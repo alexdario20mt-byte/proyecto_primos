@@ -30,7 +30,7 @@ Esto elimina casi la mitad de las operaciones.
 ### 3. Uso de *list comprehensions*  
 La lista de números primos se construye con una sintaxis más rápida y limpia:
 
-```python
+python
 primos = [n for n in numeros if es_primo_optimizado(n)]
 
 
@@ -42,7 +42,7 @@ Resultados
 
 Para evaluar las mejoras se usaron dos tipos de mediciones:
 
-✔ Tiempos de ejecución
+Tiempos de ejecución
 
 Se ejecutaron ambas versiones varias veces y se midieron sus tiempos. Los resultados se utilizaron para generar:
 
@@ -52,7 +52,7 @@ comparativa_tiempos.png: compara los tiempos promedio mediante un gráfico de ba
 
 El tiempo del código optimizado es MUY inferior al del original.
 
-✔ Profiling con cProfile
+Profiling con cProfile
 
 Se ejecutó profiling_primos.py, que generó los archivos:
 
